@@ -9,7 +9,7 @@ Este presente projeto tem por objetivo, criar um aplicativo de listas para compr
 
 * Utilizar a execução do projeto local do gerenciador de pacotes Yarn
 
-**Para fazer a instalação automatizada:**
+## Para fazer a instalação automatizada ##
 
 1 - Vá na pasta onde esta o projeto;
 
@@ -19,7 +19,7 @@ Este presente projeto tem por objetivo, criar um aplicativo de listas para compr
 
 	3.1 - Siga os passos descritos no executavel;
 
-4 - Volte a pasta raiz dp projeto;
+4 - Volte a pasta raiz do projeto;
 
 5 - Entre na pasta 'frontend';
 
@@ -29,7 +29,7 @@ Este presente projeto tem por objetivo, criar um aplicativo de listas para compr
 
 7 - Pronto.
 
-**Para fazer a instalação manual(prompt de comando):**
+## Para fazer a instalação manual(prompt de comando) ##
 
 Se for usar um terminal de um editor de texto ele deve ser reiniciado após a instalação;
 
