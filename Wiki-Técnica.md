@@ -5,4 +5,6 @@ Este presente projeto tem por objetivo, criar um aplicativo de listas para compr
 ## Configurações e recomendações do projeto
  É pré requisito ter instalado o gerenciador de pacotes Yarn: https://yarnpkg.com/pt-BR/docs/install#windows-stable
 
+ É Pré-Requisito Baixar e intalar o NodeJS: https://nodejs.org/en/download;
+
 * Utilizar a execução do projeto local do gerenciador de pacotes Yarn
