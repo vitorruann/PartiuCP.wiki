@@ -17,11 +17,14 @@ Este presente projeto tem por objetivo, criar um aplicativo de listas para compr
 
 	2.1 - Siga os passos descritos no executável;
 
+		Extra: Em caso de erro, execute os seguintes comandos: yarn add @material-ui/core
+							               yarn add @material-ui/icon
+ 
 3 - Após seguir os passos volte na pasta e clique no arquivo "PartiuCompras";
 
 4 - Projeto será executado;
 
-5 - Pronto.    
+5 - Pronto.  
 
 
 ## Para fazer a instalação manual(prompt de comando) ##
