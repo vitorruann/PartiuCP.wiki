@@ -5,7 +5,7 @@ Este presente projeto tem por objetivo, criar um aplicativo de listas para compr
 ## Configurações e recomendações do projeto
  É pré requisito ter instalado o gerenciador de pacotes Yarn: https://yarnpkg.com/pt-BR/docs/install#windows-stable
 
- É Pré-Requisito Baixar e intalar o NodeJS: https://nodejs.org/en/download;
+ É Pré-Requisito Baixar e instalar o NodeJS: https://nodejs.org/en/download;
 
 * Utilizar a execução do projeto local do gerenciador de pacotes Yarn
 
@@ -13,21 +13,16 @@ Este presente projeto tem por objetivo, criar um aplicativo de listas para compr
 
 1 - Vá na pasta onde esta o projeto;
 
-2 - Entre na pasta 'backend';
+2 - Clique no Arquivo "Instalador";
 
-3 - Execute o arquivo 'back';
+	2.1 - Siga os passos descritos no executável;
 
-	3.1 - Siga os passos descritos no executavel;
+3 - Após seguir os passos volte na pasta e clique no arquivo "PartiuCompras";
 
-4 - Volte a pasta raiz do projeto;
+4 - Projeto será executado;
 
-5 - Entre na pasta 'frontend';
+5 - Pronto.    
 
-6 - Execute o arquivo 'front';
-
-	6.1 - Siga os passos descritos no executavel;
-
-7 - Pronto.
 
 ## Para fazer a instalação manual(prompt de comando) ##
 
